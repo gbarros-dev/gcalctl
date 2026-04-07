@@ -1,0 +1,8 @@
+node_modules/
+dist/
+
+# local runtime files
+.config/gcalctl/
+
+# secrets / credentials used for OAuth setup
+google.json
